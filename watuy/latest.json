@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-14T15:51:19Z",
-  "version": "1.13.37",
-  "notes": "# Watuy 1.13.37\r\n\r\n- **Descifrado de WhatsApp para Android.** Al elegir una carpeta o ZIP desde **Analizar extracción**, Watuy busca la copia de mensajes antes de iniciar el inventario completo. **Descifrar e importar** incorpora la copia actual con las bases auxiliares compatibles.\r\n- **Clave en 16 bloques.** Escribe cuatro caracteres por bloque o pega la clave completa. El campo avanza automáticamente y permite corregir un bloque sin desplazar los demás. La clave está oculta por defecto.\r\n- **Selección de archivos.** Los adjuntos cifrados reconocibles por nombre y las copias incrementales se mantienen en el inventario, fuera de las opciones de descifrado de bases individuales. Los avisos distinguen una clave no autenticada de un contenido incompatible.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcXZBaDc3UEo2dDZvbEFtSnBlSFMxQlZwdnFJQnZ4NzFtUnRDUDB0blkwUncvaTh1Y2pMVkNXUHcxS1BBelh0QWtENzJINVBnd1ZpQXIybnBQMWdvcHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYzNDc5CWZpbGU6V2F0dXlfMS4xMy4zN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMy4zNwpZaGNjWDlOcVF4VFhpcmZKcFAvditncG9XaXRNOWQzQlhmVERQSXRhek1GdzZoejB6L0hrVzJsYkRhZ0tTN2NTTERxUGlrTW5vL2ZxU1Z2U0lQUHdBQT09Cg==",
-      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.13.37/Watuy_1.13.37_by-wifituga_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcWdQU0M0dElLcWlBTnBjd0NsWXp3a1NKY2dBSlhGUGVLT2FNbEhmY3FQOWdac2RmKytaejRIcSs3TU1ja2hNNXNEa2VvMVJjczhuZkpxaVpQM3UvVnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcwNDAwCWZpbGU6V2F0dXlfMS4xMy4zOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMy4zOApjWTRVWUhXbXk4TWRBaEVocGJPMGpYb0p1RE1uT05zbk9MekEwTXFaZldiQnczWGFBTDhEV2ErRnhVTk1HNWtJUzc5R0xISjVmZmFleFFjenppdHZDQT09Cg==",
+      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.13.38/Watuy_1.13.38_by-wifituga_x64-setup.exe"
     }
-  }
+  },
+  "notes": "# Watuy 1.13.38\r\n\r\n- Los chats se ordenan por la fecha del último mensaje disponible.\r\n- **Registros sin conversación** reúne los mensajes y eventos sin sesión asociada. Conserva cada referencia por separado en Android y iPhone.\r\n- En Android puedes comparar un registro con un grupo cuando el texto coincide con su título y primer evento, con hasta un segundo de diferencia. La comparación mantiene ambos registros separados.\r\n- La búsqueda, las estadísticas y el XLSX distinguen los registros sin conversación de los chats identificados.\r\n- Menos texto en las pantallas de caso, importación, búsqueda y análisis. Los detalles de las coincidencias se pueden desplegar en el visor.\r\n\r\nPara aplicar estos cambios a una fuente ya cargada, vuelve a analizarla en el caso.",
+  "version": "1.13.38",
+  "pub_date": "2026-12-14T17:46:41Z"
 }
