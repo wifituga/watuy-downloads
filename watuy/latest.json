@@ -1,11 +1,11 @@
 {
-  "version": "1.14.3",
+  "pub_date": "2026-12-15T14:12:34Z",
+  "notes": "# Watuy 1.14.4\r\n\r\n- **TXT de iPhone** conserva las etiquetas de cabeceras sin cuerpo cuando aparecen en otros mensajes del mismo archivo. Separa avisos de servicio y reconoce más marcas de adjuntos omitidos.\r\n- **Android para Cellebrite** recupera el titular declarado al importar. Si todos los chats proceden de la misma cuenta, el investigador puede aplicar esa declaración también a los chats donde el titular no escribió.\r\n- **Control de exportación** coteja conversaciones, remitentes, destinos y horas antes de entregar el ZIP. Los alias para el lector externo se vinculan con el registro original de identificadores de Watuy.\r\n\r\nPara reprocesar una exportación anterior, incorpora los TXT en una evidencia nueva. La presentación en Cellebrite depende de la versión y del procesamiento del UFDR.",
+  "version": "1.14.4",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcW5KOEdFV2ZsOCtEdFg1aW1mcHBYMlJQYW11eUJuM1dEYlhqSGlEVjN1bktWMDNGekZQTGxrWUNiVzFOcDZUQnA1RjU4eTd5V0lhYis2a2xBSG85M2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyNDk0CWZpbGU6V2F0dXlfMS4xNC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjE0LjMKdDhZM0I0bWNxVnU2MHloMmUxL2ZtbE1ua3A1Wmxlb0ZPVzEwbHJaa2ZtZGhyYnNLNlBaZ1lmbzE4TzArVDJ1bEFsaTBBRXpmcFhuUjQ5VmQ2cUxIQVE9PQo=",
-      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.14.3/Watuy_1.14.3_by-wifituga_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcXVacytBM0I1azFOTzVvcjJVSVhYOFZBb0ZLRWROMi9TNVdlNXprcXMwVmtxVG1zQWU1RHZhditsVDUwSk96U1FodlE5Um1TcHBlMzdQUkVqVWs0TVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzOTUzCWZpbGU6V2F0dXlfMS4xNC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjE0LjQKQkN6WDVSVHhlbkczL0NZRzMwTit5M1ZBdTZ2bkN6ZDh3a0VMQVJWUGVETWNUTE8yeFZ1NnQwNmFSb2NGbWhwQnJUdTdza3lTaG1Ib2h6ZC9BK3QrQ3c9PQo=",
+      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.14.4/Watuy_1.14.4_by-wifituga_x64-setup.exe"
     }
-  },
-  "pub_date": "2026-12-15T13:48:15Z",
-  "notes": "# Watuy 1.14.3\r\n\r\n- **Proyectos y custodios** reúne los casos de una investigación. Puedes incorporar un caso existente sin duplicar la evidencia y cambiar de custodio con Ctrl + Mayús + C.\r\n- **Reapertura** recupera los análisis guardados al cerrar el proyecto o reiniciar Watuy en la misma cuenta de Windows. La primera vez que abras un caso de una versión anterior tendrás que analizarlo una vez. Si la base descifrada ya está incorporada, puedes reutilizarla sin volver a introducir la clave.\r\n- **Revisión** da acceso a chats, llamadas y avisos. Los inventarios, el último cotejo de archivos y el detalle de la cobertura están en **Fuentes y trazabilidad**. Watuy avisa si cambia la evidencia o si no consigue guardar o verificar el análisis.\r\n- **Android** incorpora dos bases auxiliares adicionales en paquetes de una sola raíz. El visor y el XLSX distinguen citas de estado y contenido de visualización única. El cotejo conserva las referencias multimedia sin un mensaje único compatible.\r\n- **Herramientas** agrupa las opciones avanzadas y permite vincular adjuntos de iPhone desde un índice de respaldo compatible.\r\n\r\nConserva las carpetas de los casos y la evidencia original. Si cambia la carpeta de adjuntos, repite el cotejo."
+  }
 }
