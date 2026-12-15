@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-15T14:12:34Z",
-  "notes": "# Watuy 1.14.4\r\n\r\n- **TXT de iPhone** conserva las etiquetas de cabeceras sin cuerpo cuando aparecen en otros mensajes del mismo archivo. Separa avisos de servicio y reconoce más marcas de adjuntos omitidos.\r\n- **Android para Cellebrite** recupera el titular declarado al importar. Si todos los chats proceden de la misma cuenta, el investigador puede aplicar esa declaración también a los chats donde el titular no escribió.\r\n- **Control de exportación** coteja conversaciones, remitentes, destinos y horas antes de entregar el ZIP. Los alias para el lector externo se vinculan con el registro original de identificadores de Watuy.\r\n\r\nPara reprocesar una exportación anterior, incorpora los TXT en una evidencia nueva. La presentación en Cellebrite depende de la versión y del procesamiento del UFDR.",
-  "version": "1.14.4",
+  "version": "1.14.5",
+  "notes": "# Watuy 1.14.5\r\n\r\n- **Android para Cellebrite** usa alias sintéticos con los sufijos `@s.whatsapp.net` para participantes y `@g.us` para grupos. Los alias conservan la relación con cada chat sin inventar números de teléfono.\r\n- **Avisos de servicio** llevan la etiqueta «Sistema» en el directorio del ZIP cuando Watuy reconoce el aviso. Se conservan los campos originales sin atribuir el mensaje a una persona.\r\n- **Importación TXT** reconoce más avisos de iPhone. Si la etiqueta del custodio no aparece en el chat, la dirección queda sin determinar. Al exportar, Watuy permite revisar los espacios al inicio o al final de las etiquetas.\r\n- **Adjuntos** se agiliza la generación de paquetes con miles de archivos.\r\n\r\nPara obtener los nuevos alias, vuelve a exportar el ZIP. Para aplicar el reconocimiento ampliado de avisos a un lote antiguo, importa los TXT en una evidencia nueva. La presentación final depende de la versión de Cellebrite y del procesamiento del UFDR.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcXVacytBM0I1azFOTzVvcjJVSVhYOFZBb0ZLRWROMi9TNVdlNXprcXMwVmtxVG1zQWU1RHZhditsVDUwSk96U1FodlE5Um1TcHBlMzdQUkVqVWs0TVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzOTUzCWZpbGU6V2F0dXlfMS4xNC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjE0LjQKQkN6WDVSVHhlbkczL0NZRzMwTit5M1ZBdTZ2bkN6ZDh3a0VMQVJWUGVETWNUTE8yeFZ1NnQwNmFSb2NGbWhwQnJUdTdza3lTaG1Ib2h6ZC9BK3QrQ3c9PQo=",
-      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.14.4/Watuy_1.14.4_by-wifituga_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcW5odTcyUnNpRWZzSXlXTG42emNJeUVzZHBEbzVjUmRWZjV6SkptREVOTERNQThNTGQ1YjQ5WTdLcmtrRGJKZlh4UkJUUHVPMlB2S3lzYkw0aVdyRGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3MDc0CWZpbGU6V2F0dXlfMS4xNC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjE0LjUKaEZFZ1g0R20vd2tTT3ZUTVlUckZ3NktYZlRjY0FEWGhnK1ViVU1qSi9HcVB5MmZFYkdjbFFiZ0l3MmU5YUxhSFNiVm4vbTdrUDB6emUvK0ZYMHhXQ3c9PQo=",
+      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.14.5/Watuy_1.14.5_by-wifituga_x64-setup.exe"
     }
-  }
+  },
+  "pub_date": "2026-12-15T15:04:35Z"
 }
