@@ -1,11 +1,11 @@
 {
-  "version": "1.14.5",
-  "notes": "# Watuy 1.14.5\r\n\r\n- **Android para Cellebrite** usa alias sintéticos con los sufijos `@s.whatsapp.net` para participantes y `@g.us` para grupos. Los alias conservan la relación con cada chat sin inventar números de teléfono.\r\n- **Avisos de servicio** llevan la etiqueta «Sistema» en el directorio del ZIP cuando Watuy reconoce el aviso. Se conservan los campos originales sin atribuir el mensaje a una persona.\r\n- **Importación TXT** reconoce más avisos de iPhone. Si la etiqueta del custodio no aparece en el chat, la dirección queda sin determinar. Al exportar, Watuy permite revisar los espacios al inicio o al final de las etiquetas.\r\n- **Adjuntos** se agiliza la generación de paquetes con miles de archivos.\r\n\r\nPara obtener los nuevos alias, vuelve a exportar el ZIP. Para aplicar el reconocimiento ampliado de avisos a un lote antiguo, importa los TXT en una evidencia nueva. La presentación final depende de la versión de Cellebrite y del procesamiento del UFDR.",
+  "pub_date": "2026-12-15T17:11:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcW5odTcyUnNpRWZzSXlXTG42emNJeUVzZHBEbzVjUmRWZjV6SkptREVOTERNQThNTGQ1YjQ5WTdLcmtrRGJKZlh4UkJUUHVPMlB2S3lzYkw0aVdyRGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3MDc0CWZpbGU6V2F0dXlfMS4xNC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjE0LjUKaEZFZ1g0R20vd2tTT3ZUTVlUckZ3NktYZlRjY0FEWGhnK1ViVU1qSi9HcVB5MmZFYkdjbFFiZ0l3MmU5YUxhSFNiVm4vbTdrUDB6emUvK0ZYMHhXQ3c9PQo=",
-      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.14.5/Watuy_1.14.5_by-wifituga_x64-setup.exe"
+      "url": "https://github.com/wifituga/watuy-downloads/releases/download/v1.14.6/Watuy_1.14.6_by-wifituga_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMyt2UmRJNmpFcXJQRTM1eXJvT1hsQWZ4MHpqS2ZjODR3YTBQS01RWDZRbXBRUXJ2L25SbWNJK1haaDRMZnZScTB5YVpUUW1CZkFuYkdKNmlZTmFadjRiT2ZoR29oS1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0Njg4CWZpbGU6V2F0dXlfMS4xNC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjE0LjYKMnEyZzNHT2tEaE5vWUJNU3hGUDN3WEVkMkhWdUVaUXdzSnZOWjQ0bStvUWlrVHh0SWRqcThwTkMxeG9WTXpZaDNIcnpaT2NZbGRaU0xRdDJlVWhKQ3c9PQo="
     }
   },
-  "pub_date": "2026-12-15T15:04:35Z"
+  "notes": "# Watuy 1.14.6\r\n\r\n- En los chats importados de WhatsApp TXT puedes **identificar o cambiar al titular** desde el visor. El selector distingue los espacios al inicio y al final y muestra en cuántos chats aparece cada remitente.\r\n- La elección actualiza la dirección de los mensajes y las estadísticas. Solo se asigna dirección en los chats donde aparece la etiqueta exacta. Los avisos de sistema se cuentan por separado.\r\n- Watuy conserva la elección al cerrar el proyecto o volver a analizar la evidencia. La actualización admite los análisis compatibles guardados con 1.14.4 y 1.14.5, con las mismas verificaciones de procedencia.\r\n\r\nPara corregir un lote existente, abre el visor, elige **Identificar titular**, revisa el remitente y pulsa **Guardar titular**. Los TXT y los ZIP ya exportados permanecen intactos. El titular de la exportación para Cellebrite se elige por separado.",
+  "version": "1.14.6"
 }
