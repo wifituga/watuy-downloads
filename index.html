@@ -3,169 +3,400 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#050505" />
+    <title>Watuy: analizador forense de chats para Windows</title>
     <meta
       name="description"
-      content="Descarga oficial de Watuy, analizador forense de bases SQLite móviles, by wifituga."
+      content="Descarga oficial de Watuy. Analiza chats de WhatsApp y Microsoft Teams sobre copias verificadas y genera informes reproducibles. Gratis para uso no comercial."
     />
     <meta name="author" content="wifituga" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#17251e" />
     <link rel="canonical" href="https://wifituga.github.io/watuy-downloads/" />
     <link rel="icon" href="assets/watuy-turtle.svg?v=2" type="image/svg+xml" />
+
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Watuy" />
-    <meta property="og:title" content="Watuy — descargas oficiales" />
+    <meta property="og:locale" content="es" />
+    <meta property="og:title" content="Watuy: analiza chats sin tocar la evidencia" />
     <meta
       property="og:description"
-      content="Analizador forense de bases SQLite móviles — by wifituga."
+      content="Analizador forense de mensajería para Windows, by wifituga."
     />
+    <meta property="og:url" content="https://wifituga.github.io/watuy-downloads/" />
     <meta
-      property="og:url"
-      content="https://wifituga.github.io/watuy-downloads/"
+      property="og:image"
+      content="https://wifituga.github.io/watuy-downloads/assets/portada.png"
     />
-    <title>Watuy — descargas oficiales | by wifituga</title>
-    <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Una conversación inventada junto a los registros de su base de datos, donde faltan dos números."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="preload"
+      href="assets/fonts/atkinson-next.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css?v=2" />
+    <script src="app.js?v=2" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#descarga">Saltar a descargas</a>
+    <a class="salto" href="#descarga">Saltar a la descarga</a>
 
-    <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="Watuy, inicio">
-        <img src="assets/watuy-turtle.svg?v=2" alt="" width="34" height="34" />
-        <span class="brand-copy"><b>WATUY</b><small>by wifituga</small></span>
+    <header class="cabecera">
+      <a class="marca" href="#inicio">
+        <img src="assets/tortuga.svg" alt="" width="40" height="32" />
+        <span>Watuy</span>
       </a>
-      <nav aria-label="Navegación principal">
-        <a href="#descarga">DESCARGAR</a>
-        <a href="#integridad">VERIFICAR</a>
-        <a href="https://wifituga.github.io/" rel="me">MÁS HERRAMIENTAS ↗</a>
+      <nav aria-label="Principal">
+        <a href="#fuentes">Qué abre</a>
+        <a href="#evidencia">Evidencia</a>
+        <a href="#ventajas">Ventajas</a>
+        <a href="#novedades">Novedades</a>
       </nav>
+      <a class="boton boton-chico" href="#descarga">Descargar</a>
     </header>
 
     <main id="inicio">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-mark">
-          <img src="assets/watuy-turtle.svg?v=2" alt="" width="152" height="152" />
-        </div>
-        <div class="hero-copy">
-          <div class="kicker">
-            <span class="status-dot"></span> WINDOWS / SQLITE / FORENSICS
-          </div>
-          <h1 id="hero-title">
-            ANALIZA.<br />VERIFICA.<br /><span>DOCUMENTA.</span>
-          </h1>
+      <section class="portada" aria-labelledby="titulo">
+        <div class="portada-texto">
+          <h1 id="titulo">Analiza chats sin tocar la evidencia</h1>
           <p>
-            Watuy analiza bases SQLite extraídas de dispositivos móviles sin
-            abrir la evidencia original. Trabaja sobre copias verificadas y
-            genera reportes reproducibles.
+            Watuy abre extracciones de WhatsApp y Microsoft Teams, trabaja sobre
+            copias verificadas y permite llegar desde cada mensaje hasta su
+            registro original.
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#descarga"
-              >DESCARGAR WATUY ↓</a
-            >
-            <span id="hero-version" class="version-label" aria-live="polite"
-              >CARGANDO VERSIÓN…</span
-            >
-          </div>
-        </div>
-      </section>
-
-      <section class="manifesto" aria-label="Principios de Watuy">
-        <span>01 / EVIDENCIA ORIGINAL SOLO LECTURA</span>
-        <span>02 / SHA-256 Y AUDIT LOG</span>
-        <span>03 / HALLAZGOS, NO CONCLUSIONES</span>
-      </section>
-
-      <section
-        id="descarga"
-        class="section download-section"
-        aria-labelledby="download-title"
-      >
-        <div class="section-heading">
-          <p class="section-index">[ 01 ]</p>
-          <div>
-            <p class="eyebrow">ÚLTIMA VERSIÓN ESTABLE</p>
-            <h2 id="download-title">DESCARGA OFICIAL</h2>
-          </div>
-          <div class="release-meta">
-            <b id="release-version">—</b>
-            <span id="release-date">Consultando release…</span>
-          </div>
-        </div>
-
-        <div
-          id="download-grid"
-          class="download-grid"
-          aria-live="polite"
-          aria-busy="true"
-        >
-          <div class="loading-card">CARGANDO DESCARGAS…</div>
-        </div>
-
-        <noscript>
-          <p class="fallback">
-            JavaScript está desactivado.
+          <div class="acciones">
             <a
+              class="boton"
+              data-enlace="exe"
               href="https://github.com/wifituga/watuy-downloads/releases/latest"
-              >Abre la release más reciente.</a
+              >Descargar Watuy <span data-version></span></a
             >
+            <a class="enlace" href="#verificar">Verificar un instalador</a>
+          </div>
+          <p class="nota">
+            Para Windows 10 y 11 de 64 bits. Gratis para uso no comercial.
           </p>
-        </noscript>
+        </div>
+
+        <figure class="cotejo">
+          <div class="cotejo-cabeza" aria-hidden="true">
+            <div class="cara">
+              <span class="avatar">LV</span>
+              <span><b>Lucía Vera</b>En el teléfono</span>
+            </div>
+            <div class="columnas">
+              <span>ZSORT</span><span>ZMESSAGEDATE</span><span>ZMESSAGETYPE</span
+              ><span>ZTEXT</span>
+            </div>
+          </div>
+          <div id="filas" class="filas" role="group" aria-label="Mensajes y sus registros">
+            <button type="button" class="fila" aria-pressed="false" data-nota="La base guarda la hora como segundos desde 2001. El tipo 0 es un mensaje de texto.">
+              <span class="ve"><span class="globo">¿Salió?<small>10:02</small></span></span>
+              <span class="graba"><span>41</span><span>794761331</span><span>0</span><span>¿Salió?</span></span>
+            </button>
+            <button type="button" class="fila" aria-pressed="false" data-nota="ZSORT numera uno a uno los mensajes de cada chat. Por eso un salto en esa columna llama la atención.">
+              <span class="ve propio"><span class="globo">Sí, hoy<small>10:03</small></span></span>
+              <span class="graba"><span>42</span><span>794761420</span><span>0</span><span>Sí, hoy</span></span>
+            </button>
+            <button type="button" class="fila" aria-pressed="false" data-nota="El tipo 14 es un indicio de que el mensaje se eliminó para todos. El registro sigue ahí, pero ya no tiene el texto.">
+              <span class="ve"><span class="globo globo-vacio">Se eliminó este mensaje<small>10:05</small></span></span>
+              <span class="graba"><span>43</span><span>794761508</span><span class="raro">14</span><span class="nulo">NULL</span></span>
+            </button>
+            <button type="button" class="fila fila-hueco" aria-pressed="true" data-nota="En el teléfono no se nota nada. En la base faltan los números 44 y 45, algo compatible con mensajes retirados del chat. Hay que correlacionarlo con otras fuentes.">
+              <span class="ve"><span class="solo-lector">En el teléfono no aparece nada.</span></span>
+              <span class="graba"><span>44</span><span>sin registro</span><span>45</span><span>sin registro</span></span>
+            </button>
+            <button type="button" class="fila" aria-pressed="false" data-nota="El tipo 1 es una foto. WhatsApp guarda la huella SHA-256 del archivo, y Watuy la compara con el que hay en la extracción.">
+              <span class="ve propio"><span class="globo globo-foto"><svg viewBox="0 0 132 60" aria-hidden="true"><rect width="132" height="60" fill="#c8b18c"/><path d="M0 44h132v16H0z" fill="#8f7450"/><path d="M34 20h52v30H34z" fill="#b98548"/><path d="M34 20h52v7H34z" fill="#d3a262"/><path d="M56 20h8v30h-8z" fill="#ecd9ae"/><path d="M68 33h14v10H68z" fill="#fffdf5"/><path d="M70 35h10v1.4H70zm0 3h7v1.4h-7z" fill="#6d5636"/></svg><span class="solo-lector">Foto de un paquete</span><small>10:11</small></span></span>
+              <span class="graba"><span>46</span><span>794761887</span><span>1</span><span class="nulo">NULL</span></span>
+            </button>
+            <button type="button" class="fila" aria-pressed="false" data-nota="Un mensaje normal también se puede cotejar. En Watuy, cada uno lleva a su registro original.">
+              <span class="ve"><span class="globo">Gracias<small>10:12</small></span></span>
+              <span class="graba"><span>47</span><span>794761923</span><span>0</span><span>Gracias</span></span>
+            </button>
+          </div>
+          <p id="explica" class="explica" role="status">
+            En el teléfono no se nota nada. En la base faltan los números 44 y 45,
+            algo compatible con mensajes retirados del chat. Hay que correlacionarlo
+            con otras fuentes.
+          </p>
+          <figcaption>
+            Conversación inventada, con las columnas reales de la base de WhatsApp
+            para iPhone. Pulsa un mensaje para ver qué queda registrado.
+          </figcaption>
+        </figure>
       </section>
 
-      <section
-        id="integridad"
-        class="section integrity-section"
-        aria-labelledby="integrity-title"
-      >
-        <div class="section-heading compact">
-          <p class="section-index">[ 02 ]</p>
+      <section id="fuentes" class="banda" aria-labelledby="fuentes-t">
+        <h2 id="fuentes-t">Qué puede abrir</h2>
+        <dl class="fuentes">
           <div>
-            <p class="eyebrow">ANTES DE EJECUTAR</p>
-            <h2 id="integrity-title">VERIFICA LA INTEGRIDAD</h2>
+            <dt>WhatsApp de iPhone</dt>
+            <dd>
+              La base <code>ChatStorage.sqlite</code>, suelta o dentro de un respaldo
+              local. Si el respaldo está cifrado, hace falta su contraseña.
+            </dd>
+          </div>
+          <div>
+            <dt>WhatsApp de Android</dt>
+            <dd>
+              La base <code>msgstore.db</code> y los respaldos crypt12, crypt14 y
+              crypt15, con su clave. El descifrado es experimental.
+            </dd>
+          </div>
+          <div>
+            <dt>Microsoft Teams</dt>
+            <dd>
+              Exportaciones de Purview eDiscovery en PST, ZIP y CSV, y archivos RSMF.
+            </dd>
+          </div>
+          <div>
+            <dt>Cellebrite y Oxygen</dt>
+            <dd>
+              Contenedores UFDR y carpetas de una extracción. Watuy busca dentro las
+              bases que reconoce.
+            </dd>
+          </div>
+          <div>
+            <dt>Chats exportados</dt>
+            <dd>
+              Los TXT y ZIP que crea WhatsApp al exportar un chat, con sus adjuntos.
+            </dd>
+          </div>
+          <div>
+            <dt>Llamadas de iPhone</dt>
+            <dd>El historial de llamadas del sistema, <code>CallHistory</code>.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="evidencia" class="banda banda-alta" aria-labelledby="evidencia-t">
+        <h2 id="evidencia-t">El original nunca se abre</h2>
+        <p class="entrada">
+          Watuy solo lo lee para calcular su huella y copiarlo. Todo lo demás ocurre
+          sobre la copia de trabajo.
+        </p>
+        <ol class="cadena">
+          <li>
+            <h3>Original</h3>
+            <p>Solo lectura. Se queda donde estaba.</p>
+            <code>17c9e5ef…cd6d9</code>
+          </li>
+          <li>
+            <h3>Copia intacta</h3>
+            <p>Referencia dentro del caso. No se abre con SQLite.</p>
+            <code>17c9e5ef…cd6d9</code>
+          </li>
+          <li>
+            <h3>Copia de trabajo</h3>
+            <p>La única que se analiza. Su huella se vuelve a comprobar.</p>
+            <code>17c9e5ef…cd6d9</code>
+          </li>
+          <li class="cadena-fin">
+            <h3>Informe</h3>
+            <p>Firmado, con la metodología y las huellas de cada fuente.</p>
+            <code>Firma Ed25519</code>
+          </li>
+        </ol>
+
+        <div class="registro">
+          <div>
+            <h3>Cada acción deja constancia</h3>
+            <p>
+              El registro del caso solo crece. Cada línea lleva la huella de la
+              anterior, así que se puede seguir quién hizo qué y en qué orden.
+            </p>
+          </div>
+          <div class="desplaza" tabindex="0" role="region" aria-label="Ejemplo del registro de auditoría">
+            <table>
+              <thead>
+                <tr><th>Hora UTC</th><th>Acción</th><th>Huella anterior</th><th>Huella</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>14:02:07</td><td>case_create</td><td>00000000</td><td class="h1">67c688cc</td></tr>
+                <tr><td>14:03:41</td><td>evidence_ingest_done</td><td class="h1">67c688cc</td><td class="h2">47cb1f5d</td></tr>
+                <tr><td>14:09:58</td><td>analysis_run</td><td class="h2">47cb1f5d</td><td>a0b1a65b</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
-        <div class="integrity-grid">
+      </section>
+
+      <section class="banda banda-lado" aria-labelledby="caso-t">
+        <h2 id="caso-t">Del primer chat al informe</h2>
+        <dl class="tareas">
+          <div>
+            <dt>Revisar</dt>
+            <dd>
+              Marca cada chat como revisado y ponle una etiqueta y una nota. El
+              avance queda a la vista, por fuente y por persona.
+            </dd>
+          </div>
+          <div>
+            <dt>Buscar</dt>
+            <dd>
+              Combina términos, guarda las listas en el caso y ordena los resultados
+              del más reciente al más antiguo, o al revés.
+            </dd>
+          </div>
+          <div>
+            <dt>Señalar</dt>
+            <dd>
+              Saltos en la numeración, indicios de revocación y fragmentos de texto
+              residual, cada uno con el lugar de donde sale.
+            </dd>
+          </div>
+          <div>
+            <dt>Repartir</dt>
+            <dd>
+              Cada persona revisa una copia del caso. Watuy une el trabajo sin
+              reemplazar nada y muestra las etiquetas que no coinciden.
+            </dd>
+          </div>
+          <div>
+            <dt>Entregar</dt>
+            <dd>
+              Informe en Excel con metodología y anexos, los mensajes marcados en
+              HTML, y salidas para Cellebrite y RSMF.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="ventajas" class="banda ventajas" aria-labelledby="ventajas-t">
+        <h2 id="ventajas-t">Pensado para responder por cada dato</h2>
+        <ul>
+          <li>
+            <strong>Todo en tu equipo</strong> El caso se analiza sin conexión a
+            internet y se queda en la carpeta que elijas.
+          </li>
+          <li>
+            <strong>Cada dato con su origen</strong> Cada mensaje, llamada o foto
+            indica de qué fuente salió.
+          </li>
+          <li>
+            <strong>Resultados que se repiten</strong> El informe guarda la versión
+            de Watuy, el método y las huellas de lo que se analizó.
+          </li>
+          <li>
+            <strong>Sigues donde lo dejaste</strong> Al reabrir un caso vuelves al
+            mismo chat, con tus filtros y tu búsqueda.
+          </li>
+        </ul>
+      </section>
+
+      <section id="descarga" class="banda descarga" aria-labelledby="descarga-t">
+        <div class="descarga-cabeza">
+          <h2 id="descarga-t">Descargar Watuy <span data-version></span></h2>
+          <p id="fecha">Última versión publicada</p>
+        </div>
+
+        <div class="paquetes">
           <article>
-            <span class="pixel-icon">#</span>
-            <h3>SHA-256</h3>
-            <p>
-              Compara el hash del instalador con el valor publicado junto al
-              archivo.
-            </p>
-            <code>Get-FileHash .\Watuy_*.exe -Algorithm SHA256</code>
+            <h3>Instalador EXE</h3>
+            <p>El recomendado. Crea los accesos directos y avisa cuando hay una versión nueva.</p>
+            <a
+              class="boton"
+              data-enlace="exe"
+              href="https://github.com/wifituga/watuy-downloads/releases/latest"
+              >Descargar EXE</a
+            >
+            <p class="peso" data-peso="exe">Windows de 64 bits</p>
+            <div class="huella" data-huella="exe" hidden>
+              <span>SHA-256</span><code></code>
+              <button type="button" class="copiar">Copiar</button>
+            </div>
           </article>
           <article>
-            <span class="pixel-icon">✓</span>
-            <h3>UPDATER FIRMADO</h3>
-            <p>
-              Las actualizaciones automáticas requieren una firma válida antes
-              de instalarse.
-            </p>
+            <h3>Paquete MSI</h3>
+            <p>Para instalarlo en varios equipos con políticas de grupo o MDM.</p>
+            <a
+              class="boton boton-claro"
+              data-enlace="msi"
+              href="https://github.com/wifituga/watuy-downloads/releases/latest"
+              >Descargar MSI</a
+            >
+            <p class="peso" data-peso="msi">Windows de 64 bits</p>
+            <div class="huella" data-huella="msi" hidden>
+              <span>SHA-256</span><code></code>
+              <button type="button" class="copiar">Copiar</button>
+            </div>
           </article>
-          <article>
-            <span class="pixel-icon">!</span>
-            <h3>CONTEXTO FORENSE</h3>
+        </div>
+
+        <div id="verificar" class="verificar">
+          <div>
+            <h3>Comprueba que es el auténtico</h3>
             <p>
-              Watuy es una herramienta de apoyo. Sus resultados requieren
-              revisión profesional.
+              Al abrir el instalador, Windows puede mostrar «Windows protegió su PC»
+              porque es de un editor sin firma de código. Comprueba antes el archivo
+              aquí.
             </p>
-          </article>
+            <p>
+              Si coincide, pulsa <b>Más información</b> y luego
+              <b>Ejecutar de todas formas</b>. Las actualizaciones automáticas sí van
+              firmadas, y Watuy lo comprueba antes de instalarlas.
+            </p>
+            <details>
+              <summary>Hacerlo con PowerShell</summary>
+              <pre tabindex="0"><code id="orden">Get-FileHash .\Watuy_*_x64-setup.exe</code></pre>
+            </details>
+          </div>
+          <div id="zona" class="zona">
+            <input id="archivo" type="file" accept=".exe,.msi" />
+            <label for="archivo">
+              <strong>Elige el instalador descargado</strong>
+              <span>o suéltalo aquí. Se comprueba en tu navegador, sin subirlo.</span>
+            </label>
+            <p id="resultado" role="status"></p>
+          </div>
+        </div>
+
+        <p class="licencia">
+          Requiere Microsoft Edge WebView2, ya incluido en Windows 11 y en Windows 10
+          actualizado. Puedes usar Watuy gratis con fines internos no comerciales,
+          incluida la investigación. Modificarlo, redistribuirlo o usarlo para
+          prestar servicios comerciales requiere autorización escrita de wifituga.
+        </p>
+      </section>
+
+      <section id="novedades" class="banda banda-lado" aria-labelledby="novedades-t">
+        <div>
+          <h2 id="novedades-t">Novedades</h2>
+          <p class="versiones">
+            <a href="https://github.com/wifituga/watuy-downloads/releases"
+              >Versiones anteriores</a
+            >
+          </p>
+        </div>
+        <div id="notas" class="notas">
+          <p>
+            Las notas de cada versión están en
+            <a href="https://github.com/wifituga/watuy-downloads/releases/latest"
+              >la publicación más reciente</a
+            >.
+          </p>
         </div>
       </section>
     </main>
 
-    <footer>
-      <a class="footer-brand" href="https://wifituga.github.io/">
-        <img src="assets/watuy-turtle.svg?v=2" alt="" width="42" height="42" />
-        <div><b>WATUY</b><span>by wifituga</span></div>
+    <footer class="pie">
+      <a class="marca" href="/">
+        <img src="assets/tortuga.svg" alt="" width="40" height="32" />
+        <span>wifituga</span>
       </a>
-      <p>© 2026 wifituga · DESCARGAS OFICIALES</p>
-      <a
-        href="https://github.com/wifituga/watuy-downloads/releases/latest"
-        rel="noopener"
-        >RELEASE ACTUAL ↗</a
-      >
+      <p>© 2026 wifituga. Descargas oficiales de Watuy.</p>
+      <nav aria-label="Enlaces del pie">
+        <a href="/">Más herramientas</a>
+        <a href="https://github.com/wifituga/watuy-downloads/releases">GitHub</a>
+      </nav>
     </footer>
   </body>
 </html>
