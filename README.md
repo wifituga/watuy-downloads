@@ -14,6 +14,7 @@ Los instaladores se publican con su hash SHA-256 y el updater de Tauri requiere 
 HTML, CSS y JavaScript sin dependencias ni compilación. No hay que editarla al publicar una versión:
 
 - La versión, el enlace al EXE y las novedades salen de `watuy/latest.json`. Ese archivo también lo lee la aplicación para actualizarse: no lo muevas ni cambies su formato.
+- Si una versión se publica a mano, sin la firma del updater, sus datos van en `watuy/publicada.json`, con el mismo formato y sin `signature`. La página muestra la más nueva de los dos archivos, así que no hay que borrarlo después.
 - El tamaño, las huellas y el enlace al MSI salen de la API de GitHub.
 - El comprobador calcula la huella del instalador en el navegador y la compara con todas las versiones publicadas.
 

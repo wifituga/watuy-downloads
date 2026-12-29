@@ -49,9 +49,19 @@
   const sha = (asset) =>
     asset?.digest?.startsWith("sha256:") ? asset.digest.slice(7).toLowerCase() : "";
 
-  // latest.json está en este mismo sitio: no depende de los límites de la API.
-  const manifiesto = fetch("watuy/latest.json", { cache: "no-cache" })
-    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))))
+  // Los dos archivos están en este mismo sitio: no dependen de los límites de la API.
+  // latest.json es también el que lee la aplicación, y exige una versión firmada.
+  // publicada.json tiene la última que se subió a mano, sin esa firma.
+  const leer = (archivo) =>
+    fetch(archivo, { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+  const orden = (m) =>
+    String(m?.version ?? "0")
+      .split(".")
+      .reduce((total, parte) => total * 1000 + Number(parte), 0);
+  const manifiesto = Promise.all([leer("watuy/latest.json"), leer("watuy/publicada.json")])
+    .then(([firmada, manual]) => (orden(manual) > orden(firmada) ? manual : firmada))
     .then((m) => {
       const exe = m.platforms?.["windows-x86_64"]?.url;
       mostrarVersion(String(m.version), m.pub_date);
