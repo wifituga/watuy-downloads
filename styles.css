@@ -607,6 +607,24 @@ th {
 .licencia {
   color: var(--claro-2);
 }
+.prueba {
+  margin-top: 28px;
+  padding: 20px 24px;
+  border: 1px solid #e5b65c;
+  border-radius: 12px;
+}
+.prueba h3 {
+  color: #e5b65c;
+  font-size: 22px;
+}
+.prueba p {
+  max-width: 62em;
+  margin-top: 8px;
+  color: var(--claro);
+}
+.nota a {
+  color: inherit;
+}
 .paquetes {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
