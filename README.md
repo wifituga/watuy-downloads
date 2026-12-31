@@ -1,27 +1,11 @@
-# Watuy — descargas oficiales
+# Watuy: descargas y actualizaciones
 
-Sitio público de descargas de **Watuy**, by **wifituga**.
+La página de **Watuy** está en https://nonebyte.com/watuy/ y se edita en el repositorio [nonebyte](https://github.com/wifituga/nonebyte), carpeta `watuy/`. La dirección anterior, https://wifituga.github.io/watuy-downloads/, redirige ahí.
 
-- NoneByte: https://wifituga.github.io/nonebyte/
-- Web: https://wifituga.github.io/watuy-downloads/
-- Release actual: https://github.com/wifituga/watuy-downloads/releases/latest
-- Updater: https://wifituga.github.io/watuy-downloads/watuy/latest.json
+Este repositorio sigue en uso. No lo renombres, no lo borres ni le pongas un dominio propio:
 
-Los instaladores se publican con su hash SHA-256 y el updater de Tauri requiere una firma válida.
-
-## Cómo está hecha la página
-
-HTML, CSS y JavaScript sin dependencias ni compilación. No hay que editarla al publicar una versión:
-
-- La versión, el enlace al EXE y las novedades salen de `watuy/latest.json`. Ese archivo también lo lee la aplicación para actualizarse: no lo muevas ni cambies su formato.
-- Si una versión se publica a mano, sin la firma del updater, sus datos van en `watuy/publicada.json`, con el mismo formato y sin `signature`. La página muestra la más nueva de los dos archivos, así que no hay que borrarlo después.
-- El tamaño, las huellas y el enlace al MSI salen de la API de GitHub.
-- El comprobador calcula la huella del instalador en el navegador y la compara con todas las versiones publicadas.
-
-La conversación de la portada es inventada. No uses capturas con datos de un caso.
-
-Tipografías: Funnel Display y NoneByte Pixel, una versión en píxeles derivada de ella. Las dos con licencia SIL Open Font License 1.1.
-
-Comparte el estilo de NoneByte. `pixeles.js` dibuja las franjas entre secciones.
+- **Instaladores:** se publican en [Releases](https://github.com/wifituga/watuy-downloads/releases), con su huella SHA-256.
+- **`watuy/latest.json`:** los Watuy ya instalados lo leen en `https://wifituga.github.io/watuy-downloads/watuy/latest.json` para actualizarse, y exigen una firma válida. No lo muevas ni cambies su formato.
+- **`watuy/publicada.json`:** si una versión se publica a mano, sin la firma del updater, sus datos van aquí, con el mismo formato y sin `signature`. La página muestra la más nueva de los dos archivos, así que no hay que borrarlo después.
 
 © 2026 wifituga.
