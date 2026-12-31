@@ -9,8 +9,8 @@
       content="Descarga oficial de Watuy. Analiza chats de WhatsApp y Microsoft Teams sobre copias verificadas y genera informes reproducibles. Gratis durante su etapa de prueba, para uso no comercial."
     />
     <meta name="author" content="wifituga" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#17251e" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#260b3a" />
     <link rel="canonical" href="https://wifituga.github.io/watuy-downloads/" />
     <link rel="icon" href="assets/watuy-turtle.svg?v=2" type="image/svg+xml" />
 
@@ -35,22 +35,18 @@
     />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <link
-      rel="preload"
-      href="assets/fonts/atkinson-next.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link rel="stylesheet" href="styles.css?v=3" />
-    <script src="app.js?v=3" defer></script>
+    <link rel="preload" href="assets/fonts/funnel.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=4" />
+    <script src="app.js?v=4" defer></script>
+    <script src="pixeles.js?v=1" defer></script>
   </head>
   <body>
     <a class="salto" href="#descarga">Saltar a la descarga</a>
 
-    <header class="cabecera">
+    <header class="cabecera ciruela">
       <a class="marca" href="#inicio">
-        <img src="assets/tortuga.svg" alt="" width="40" height="32" />
+        <img src="assets/tortuga-lila.svg" alt="" width="40" height="32" />
         <span>Watuy</span>
       </a>
       <nav aria-label="Principal">
@@ -63,9 +59,10 @@
     </header>
 
     <main id="inicio">
-      <section class="portada" aria-labelledby="titulo">
+      <section class="portada ciruela" aria-labelledby="titulo">
         <div class="portada-texto">
-          <h1 id="titulo">Analiza chats sin tocar la evidencia</h1>
+          <h1 id="titulo">Analiza chats sin tocar la <span class="px">evidencia</span></h1>
+          <div>
           <p>
             Watuy abre extracciones de WhatsApp y Microsoft Teams, trabaja sobre
             copias verificadas y permite llegar desde cada mensaje hasta su
@@ -84,12 +81,13 @@
             Para Windows 10 y 11 de 64 bits. Gratis durante su
             <a href="#prueba">etapa de prueba</a>, para uso no comercial.
           </p>
+          </div>
         </div>
 
         <figure class="cotejo">
           <div class="cotejo-cabeza" aria-hidden="true">
             <div class="cara">
-              <span class="avatar">LV</span>
+              <span class="avatar" aria-hidden="true">LV</span>
               <span><b>Lucía Vera</b>En el teléfono</span>
             </div>
             <div class="columnas">
@@ -115,7 +113,7 @@
               <span class="graba"><span>44</span><span>sin registro</span><span>45</span><span>sin registro</span></span>
             </button>
             <button type="button" class="fila" aria-pressed="false" data-nota="El tipo 1 es una foto. WhatsApp guarda la huella SHA-256 del archivo, y Watuy la compara con el que hay en la extracción.">
-              <span class="ve propio"><span class="globo globo-foto"><svg viewBox="0 0 132 60" aria-hidden="true"><rect width="132" height="60" fill="#c8b18c"/><path d="M0 44h132v16H0z" fill="#8f7450"/><path d="M34 20h52v30H34z" fill="#b98548"/><path d="M34 20h52v7H34z" fill="#d3a262"/><path d="M56 20h8v30h-8z" fill="#ecd9ae"/><path d="M68 33h14v10H68z" fill="#fffdf5"/><path d="M70 35h10v1.4H70zm0 3h7v1.4h-7z" fill="#6d5636"/></svg><span class="solo-lector">Foto de un paquete</span><small>10:11</small></span></span>
+              <span class="ve propio"><span class="globo globo-foto"><svg viewBox="0 0 132 60" aria-hidden="true"><rect width="132" height="60" fill="#c8b4ff"/><path d="M0 44h132v16H0z" fill="#9b7fe6"/><path d="M34 20h52v30H34z" fill="#ff5226"/><path d="M34 20h52v7H34z" fill="#ff8a66"/><path d="M56 20h8v30h-8z" fill="#f3f0fa"/><path d="M68 33h14v10H68z" fill="#f3f0fa"/><path d="M70 35h10v1.4H70zm0 3h7v1.4h-7z" fill="#260b3a"/></svg><span class="solo-lector">Foto de un paquete</span><small>10:11</small></span></span>
               <span class="graba"><span>46</span><span>794761887</span><span>1</span><span class="nulo">NULL</span></span>
             </button>
             <button type="button" class="fila" aria-pressed="false" data-nota="Un mensaje normal también se puede cotejar. En Watuy, cada uno lleva a su registro original.">
@@ -135,7 +133,8 @@
         </figure>
       </section>
 
-      <section id="fuentes" class="banda" aria-labelledby="fuentes-t">
+      <section id="fuentes" class="banda papel" aria-labelledby="fuentes-t">
+        <canvas class="borde" data-color="ciruela" aria-hidden="true"></canvas>
         <h2 id="fuentes-t">Qué puede abrir</h2>
         <dl class="fuentes">
           <div>
@@ -178,7 +177,8 @@
         </dl>
       </section>
 
-      <section id="evidencia" class="banda banda-alta" aria-labelledby="evidencia-t">
+      <section id="evidencia" class="banda lila" aria-labelledby="evidencia-t">
+        <canvas class="borde" data-color="papel" aria-hidden="true"></canvas>
         <h2 id="evidencia-t">El original nunca se abre</h2>
         <p class="entrada">
           Watuy solo lo lee para calcular su huella y copiarlo. Todo lo demás ocurre
@@ -230,7 +230,8 @@
         </div>
       </section>
 
-      <section class="banda banda-lado" aria-labelledby="caso-t">
+      <section class="banda banda-lado papel" aria-labelledby="caso-t">
+        <canvas class="borde" data-color="lila" aria-hidden="true"></canvas>
         <h2 id="caso-t">Del primer chat al informe</h2>
         <dl class="tareas">
           <div>
@@ -271,7 +272,8 @@
         </dl>
       </section>
 
-      <section id="ventajas" class="banda ventajas" aria-labelledby="ventajas-t">
+      <section id="ventajas" class="banda ventajas naranja" aria-labelledby="ventajas-t">
+        <canvas class="borde" data-color="papel" aria-hidden="true"></canvas>
         <h2 id="ventajas-t">Pensado para responder por cada dato</h2>
         <ul>
           <li>
@@ -293,7 +295,8 @@
         </ul>
       </section>
 
-      <section id="descarga" class="banda descarga" aria-labelledby="descarga-t">
+      <section id="descarga" class="banda descarga ciruela" aria-labelledby="descarga-t">
+        <canvas class="borde" data-color="naranja" aria-hidden="true"></canvas>
         <div class="descarga-cabeza">
           <h2 id="descarga-t">Descargar Watuy <span data-version></span></h2>
           <p id="fecha">Última versión publicada</p>
@@ -377,7 +380,8 @@
         </p>
       </section>
 
-      <section id="novedades" class="banda banda-lado" aria-labelledby="novedades-t">
+      <section id="novedades" class="banda banda-lado papel" aria-labelledby="novedades-t">
+        <canvas class="borde" data-color="ciruela" aria-hidden="true"></canvas>
         <div>
           <h2 id="novedades-t">Novedades</h2>
           <p class="versiones">
@@ -397,16 +401,19 @@
       </section>
     </main>
 
-    <footer class="pie">
-      <a class="marca" href="/">
-        <img src="assets/tortuga.svg" alt="" width="40" height="32" />
-        <span>wifituga</span>
-      </a>
-      <p>© 2026 wifituga. Descargas oficiales de Watuy.</p>
-      <nav aria-label="Enlaces del pie">
-        <a href="/">Más herramientas</a>
-        <a href="https://github.com/wifituga/watuy-downloads/releases">GitHub</a>
-      </nav>
+    <footer class="pie naranja">
+      <canvas class="borde" data-color="papel" aria-hidden="true"></canvas>
+      <div class="pie-linea">
+        <a class="marca" href="/nonebyte/">
+          <img src="assets/tortuga.svg" alt="" width="40" height="32" />
+          <span>None<span class="px">Byte</span></span>
+        </a>
+        <p>© 2026 wifituga. Descargas oficiales de Watuy.</p>
+        <nav aria-label="Enlaces del pie">
+          <a href="/">Más herramientas</a>
+          <a href="https://github.com/wifituga/watuy-downloads/releases">GitHub</a>
+        </nav>
+      </div>
     </footer>
   </body>
 </html>

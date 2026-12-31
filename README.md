@@ -20,6 +20,8 @@ HTML, CSS y JavaScript sin dependencias ni compilación. No hay que editarla al 
 
 La conversación de la portada es inventada. No uses capturas con datos de un caso.
 
-Tipografías: Atkinson Hyperlegible Next y Mono, con licencia SIL Open Font License 1.1.
+Tipografías: Funnel Display y NoneByte Pixel, una versión en píxeles derivada de ella. Las dos con licencia SIL Open Font License 1.1.
+
+Comparte el estilo de NoneByte. `pixeles.js` dibuja las franjas entre secciones.
 
 © 2026 wifituga.
